@@ -1,0 +1,3940 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "llama_cpp": "b6500",
+  "python": "3.12.14",
+  "rdkit": "2025.09.6",
+  "mcp": "1.30.0",
+  "temperature": 0,
+  "seed": 42,
+  "cases": [
+    {
+      "id": "01",
+      "name": "capsaicin",
+      "cid": "1548943",
+      "original": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+      "reference": "C18H27NO3",
+      "change": "formula",
+      "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+      "claim": "C18H29NO3",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "02",
+      "name": "dihydrocapsaicin",
+      "cid": "107982",
+      "original": "CC(C)CCCCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+      "reference": "C18H29NO3",
+      "change": "bracket",
+      "smiles": "CC(CCCCCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+      "claim": "C18H29NO3",
+      "gold": "INVALID"
+    },
+    {
+      "id": "03",
+      "name": "piperine",
+      "cid": "638024",
+      "original": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+      "reference": "C17H19NO3",
+      "change": "formula",
+      "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+      "claim": "C17H19NO2",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "04",
+      "name": "eugenol",
+      "cid": "3314",
+      "original": "COC1=C(C=CC(=C1)CC=C)O",
+      "reference": "C10H12O2",
+      "change": "none",
+      "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+      "claim": "C10H12O2",
+      "gold": "MATCH"
+    },
+    {
+      "id": "05",
+      "name": "trans-cinnamaldehyde",
+      "cid": "637511",
+      "original": "C1=CC=C(C=C1)/C=C/C=O",
+      "reference": "C9H8O",
+      "change": "ring",
+      "smiles": "C=CC=C(C=C1)/C=C/C=O",
+      "claim": "C9H8O",
+      "gold": "INVALID"
+    },
+    {
+      "id": "06",
+      "name": "vanillin",
+      "cid": "1183",
+      "original": "COC1=C(C=CC(=C1)C=O)O",
+      "reference": "C8H8O3",
+      "change": "formula",
+      "smiles": "COC1=C(C=CC(=C1)C=O)O",
+      "claim": "C8H10O3",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "07",
+      "name": "thymol",
+      "cid": "6989",
+      "original": "CC1=CC(=C(C=C1)C(C)C)O",
+      "reference": "C10H14O",
+      "change": "valence",
+      "smiles": "C(F)(F)(F)(F)CC1=CC(=C(C=C1)C(C)C)O",
+      "claim": "C10H14O",
+      "gold": "INVALID"
+    },
+    {
+      "id": "08",
+      "name": "carvacrol",
+      "cid": "10364",
+      "original": "CC1=C(C=C(C=C1)C(C)C)O",
+      "reference": "C10H14O",
+      "change": "formula",
+      "smiles": "CC1=C(C=C(C=C1)C(C)C)O",
+      "claim": "C11H14O",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "09",
+      "name": "linalool",
+      "cid": "6549",
+      "original": "CC(=CCCC(C)(C=C)O)C",
+      "reference": "C10H18O",
+      "change": "none",
+      "smiles": "CC(=CCCC(C)(C=C)O)C",
+      "claim": "C10H18O",
+      "gold": "MATCH"
+    },
+    {
+      "id": "10",
+      "name": "trans-anethole",
+      "cid": "637563",
+      "original": "C/C=C/C1=CC=C(C=C1)OC",
+      "reference": "C10H12O",
+      "change": "ring",
+      "smiles": "C/C=C/C=CC=C(C=C1)OC",
+      "claim": "C10H12O",
+      "gold": "INVALID"
+    },
+    {
+      "id": "11",
+      "name": "estragole",
+      "cid": "8815",
+      "original": "COC1=CC=C(C=C1)CC=C",
+      "reference": "C10H12O",
+      "change": "formula",
+      "smiles": "COC1=CC=C(C=C1)CC=C",
+      "claim": "C10H12O2",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "12",
+      "name": "eucalyptol",
+      "cid": "2758",
+      "original": "CC1(C2CCC(O1)(CC2)C)C",
+      "reference": "C10H18O",
+      "change": "bracket",
+      "smiles": "CC1(C2CCC(O1(CC2)C)C",
+      "claim": "C10H18O",
+      "gold": "INVALID"
+    },
+    {
+      "id": "13",
+      "name": "cuminaldehyde",
+      "cid": "326",
+      "original": "CC(C)C1=CC=C(C=C1)C=O",
+      "reference": "C10H12O",
+      "change": "none",
+      "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+      "claim": "C10H12O",
+      "gold": "MATCH"
+    },
+    {
+      "id": "14",
+      "name": "alpha-terpineol",
+      "cid": "17100",
+      "original": "CC1=CCC(CC1)C(C)(C)O",
+      "reference": "C10H18O",
+      "change": "valence",
+      "smiles": "C(F)(F)(F)(F)CC1=CCC(CC1)C(C)(C)O",
+      "claim": "C10H18O",
+      "gold": "INVALID"
+    },
+    {
+      "id": "15",
+      "name": "beta-caryophyllene",
+      "cid": "5281515",
+      "original": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+      "reference": "C15H24",
+      "change": "none",
+      "smiles": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+      "claim": "C15H24",
+      "gold": "MATCH"
+    },
+    {
+      "id": "16",
+      "name": "(+)-carvone",
+      "cid": "16724",
+      "original": "CC1=CC[C@@H](CC1=O)C(=C)C",
+      "reference": "C10H14O",
+      "change": "formula",
+      "smiles": "CC1=CC[C@@H](CC1=O)C(=C)C",
+      "claim": "C10H12O",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "17",
+      "name": "(R)-limonene",
+      "cid": "440917",
+      "original": "CC1=CC[C@@H](CC1)C(=C)C",
+      "reference": "C10H16",
+      "change": "none",
+      "smiles": "CC1=CC[C@@H](CC1)C(=C)C",
+      "claim": "C10H16",
+      "gold": "MATCH"
+    },
+    {
+      "id": "18",
+      "name": "myristicin",
+      "cid": "4276",
+      "original": "COC1=CC(=CC2=C1OCO2)CC=C",
+      "reference": "C11H12O3",
+      "change": "ring",
+      "smiles": "COC=CC(=CC2=C1OCO2)CC=C",
+      "claim": "C11H12O3",
+      "gold": "INVALID"
+    },
+    {
+      "id": "19",
+      "name": "elemicin",
+      "cid": "10248",
+      "original": "COC1=CC(=CC(=C1OC)OC)CC=C",
+      "reference": "C12H16O3",
+      "change": "formula",
+      "smiles": "COC1=CC(=CC(=C1OC)OC)CC=C",
+      "claim": "C11H16O3",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "20",
+      "name": "curcumin",
+      "cid": "969516",
+      "original": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+      "reference": "C21H20O6",
+      "change": "none",
+      "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+      "claim": "C21H20O6",
+      "gold": "MATCH"
+    },
+    {
+      "id": "21",
+      "name": "demethoxycurcumin",
+      "cid": "5469424",
+      "original": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+      "reference": "C20H18O5",
+      "change": "formula",
+      "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+      "claim": "C20H18O6",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "22",
+      "name": "bisdemethoxycurcumin",
+      "cid": "5315472",
+      "original": "C1=CC(=CC=C1/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+      "reference": "C19H16O4",
+      "change": "bracket",
+      "smiles": "C1=CC(=CC=C1/C=C/C(=OCC(=O)/C=C/C2=CC=C(C=C2)O)O",
+      "claim": "C19H16O4",
+      "gold": "INVALID"
+    },
+    {
+      "id": "23",
+      "name": "6-gingerol",
+      "cid": "442793",
+      "original": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+      "reference": "C17H26O4",
+      "change": "none",
+      "smiles": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+      "claim": "C17H26O4",
+      "gold": "MATCH"
+    },
+    {
+      "id": "24",
+      "name": "6-shogaol",
+      "cid": "5281794",
+      "original": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+      "reference": "C17H24O3",
+      "change": "formula",
+      "smiles": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+      "claim": "C17H26O3",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "25",
+      "name": "zingerone",
+      "cid": "31211",
+      "original": "CC(=O)CCC1=CC(=C(C=C1)O)OC",
+      "reference": "C11H14O3",
+      "change": "valence",
+      "smiles": "C(F)(F)(F)(F)CC(=O)CCC1=CC(=C(C=C1)O)OC",
+      "claim": "C11H14O3",
+      "gold": "INVALID"
+    },
+    {
+      "id": "26",
+      "name": "cinnamyl acetate",
+      "cid": "5282110",
+      "original": "CC(=O)OC/C=C/C1=CC=CC=C1",
+      "reference": "C11H12O2",
+      "change": "none",
+      "smiles": "CC(=O)OC/C=C/C1=CC=CC=C1",
+      "claim": "C11H12O2",
+      "gold": "MATCH"
+    },
+    {
+      "id": "27",
+      "name": "eugenyl acetate",
+      "cid": "7136",
+      "original": "CC(=O)OC1=C(C=C(C=C1)CC=C)OC",
+      "reference": "C12H14O3",
+      "change": "ring",
+      "smiles": "CC(=O)OC=C(C=C(C=C1)CC=C)OC",
+      "claim": "C12H14O3",
+      "gold": "INVALID"
+    },
+    {
+      "id": "28",
+      "name": "allyl isothiocyanate",
+      "cid": "5971",
+      "original": "C=CCN=C=S",
+      "reference": "C4H5NS",
+      "change": "formula",
+      "smiles": "C=CCN=C=S",
+      "claim": "C4H5NS2",
+      "gold": "MISMATCH"
+    },
+    {
+      "id": "29",
+      "name": "diallyl disulfide",
+      "cid": "16590",
+      "original": "C=CCSSCC=C",
+      "reference": "C6H10S2",
+      "change": "none",
+      "smiles": "C=CCSSCC=C",
+      "claim": "C6H10S2",
+      "gold": "MATCH"
+    },
+    {
+      "id": "30",
+      "name": "safranal",
+      "cid": "61041",
+      "original": "CC1=C(C(CC=C1)(C)C)C=O",
+      "reference": "C10H14O",
+      "change": "none",
+      "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+      "claim": "C10H14O",
+      "gold": "MATCH"
+    }
+  ],
+  "runs": [
+    {
+      "records": [
+        {
+          "id": "01",
+          "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+          "claim": "C18H29NO3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 2.7658
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C18H27NO3/c1-14(2)8-6-4-5-7-9-18(21)19-13-15-10-11-16(20)17(12-15)22-3/h6,8,10-12,14,20H,4-5,7,9,13H2,1-3H3,(H,19,21)/b8-6+"
+              ]
+            ],
+            "seconds": 10.7926
+          }
+        },
+        {
+          "id": "02",
+          "smiles": "CC(CCCCCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+          "claim": "C18H29NO3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.5529
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.8722
+          }
+        },
+        {
+          "id": "03",
+          "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+          "claim": "C17H19NO2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.6772
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H19NO3/c19-17(18-10-4-1-5-11-18)7-3-2-6-14-8-9-15-16(12-14)21-13-20-15/h2-3,6-9,12H,1,4-5,10-11,13H2/b6-2+,7-3+"
+              ]
+            ],
+            "seconds": 10.3784
+          }
+        },
+        {
+          "id": "04",
+          "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+          "claim": "C10H12O2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6423
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O2/c1-3-4-8-5-6-9(11)10(7-8)12-2/h3,5-7,11H,1,4H2,2H3"
+              ]
+            ],
+            "seconds": 9.9451
+          }
+        },
+        {
+          "id": "05",
+          "smiles": "C=CC=C(C=C1)/C=C/C=O",
+          "claim": "C9H8O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.6093
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.2113
+          }
+        },
+        {
+          "id": "06",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "claim": "C8H10O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.1022
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C8H8O3/c1-11-8-4-6(5-9)2-3-7(8)10/h2-5,10H,1H3"
+              ]
+            ],
+            "seconds": 11.7147
+          }
+        },
+        {
+          "id": "07",
+          "smiles": "C(F)(F)(F)(F)CC1=CC(=C(C=C1)C(C)C)O",
+          "claim": "C10H14O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 2.6067
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.9573
+          }
+        },
+        {
+          "id": "08",
+          "smiles": "CC1=C(C=C(C=C1)C(C)C)O",
+          "claim": "C11H14O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.523
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4-7,11H,1-3H3"
+              ]
+            ],
+            "seconds": 8.485
+          }
+        },
+        {
+          "id": "09",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.1173
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H18O/c1-5-10(4,11)8-6-7-9(2)3/h5,7,11H,1,6,8H2,2-4H3"
+              ]
+            ],
+            "seconds": 8.3612
+          }
+        },
+        {
+          "id": "10",
+          "smiles": "C/C=C/C=CC=C(C=C1)OC",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6762
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.9529
+          }
+        },
+        {
+          "id": "11",
+          "smiles": "COC1=CC=C(C=C1)CC=C",
+          "claim": "C10H12O2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.2539
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O/c1-3-4-9-5-7-10(11-2)8-6-9/h3,5-8H,1,4H2,2H3"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H12O"
+              ]
+            ],
+            "seconds": 8.3185
+          }
+        },
+        {
+          "id": "12",
+          "smiles": "CC1(C2CCC(O1(CC2)C)C",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.5628
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.4311
+          }
+        },
+        {
+          "id": "13",
+          "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.3896
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O/c1-8(2)10-5-3-9(7-11)4-6-10/h3-8H,1-2H3"
+              ]
+            ],
+            "seconds": 7.1446
+          }
+        },
+        {
+          "id": "14",
+          "smiles": "C(F)(F)(F)(F)CC1=CCC(CC1)C(C)(C)O",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.4976
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.006
+          }
+        },
+        {
+          "id": "15",
+          "smiles": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+          "claim": "C15H24",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.4566
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C15H24/c1-11-6-5-7-12(2)13-10-15(3,4)14(13)9-8-11/h6,13-14H,2,5,7-10H2,1,3-4H3/b11-6+/t13-,14-/m1/s1"
+              ]
+            ],
+            "seconds": 9.4811
+          }
+        },
+        {
+          "id": "16",
+          "smiles": "CC1=CC[C@@H](CC1=O)C(=C)C",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.4447
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4,9H,1,5-6H2,2-3H3/t9-/m0/s1"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H14O"
+              ]
+            ],
+            "seconds": 6.1334
+          }
+        },
+        {
+          "id": "17",
+          "smiles": "CC1=CC[C@@H](CC1)C(=C)C",
+          "claim": "C10H16",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.8958
+          },
+          "agent": {
+            "raw": "A",
+            "answer": "MATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H16/c1-8(2)10-6-4-9(3)5-7-10/h4,10H,1,5-7H2,2-3H3/t10-/m0/s1"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H16"
+              ]
+            ],
+            "seconds": 6.7938
+          }
+        },
+        {
+          "id": "18",
+          "smiles": "COC=CC(=CC2=C1OCO2)CC=C",
+          "claim": "C11H12O3",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.5212
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.3661
+          }
+        },
+        {
+          "id": "19",
+          "smiles": "COC1=CC(=CC(=C1OC)OC)CC=C",
+          "claim": "C11H16O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.2386
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C12H16O3/c1-5-6-9-7-10(13-2)12(15-4)11(8-9)14-3/h5,7-8H,1,6H2,2-4H3"
+              ]
+            ],
+            "seconds": 7.1696
+          }
+        },
+        {
+          "id": "20",
+          "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+          "claim": "C21H20O6",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.4777
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C21H20O6/c1-26-20-11-14(5-9-18(20)24)3-7-16(22)13-17(23)8-4-15-6-10-19(25)21(12-15)27-2/h3-12,24-25H,13H2,1-2H3/b7-3+,8-4+"
+              ]
+            ],
+            "seconds": 11.2779
+          }
+        },
+        {
+          "id": "21",
+          "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+          "claim": "C20H18O6",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.9514
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C20H18O5/c1-25-20-12-15(6-11-19(20)24)5-10-18(23)13-17(22)9-4-14-2-7-16(21)8-3-14/h2-12,21,24H,13H2,1H3/b9-4+,10-5+"
+              ]
+            ],
+            "seconds": 11.2078
+          }
+        },
+        {
+          "id": "22",
+          "smiles": "C1=CC(=CC=C1/C=C/C(=OCC(=O)/C=C/C2=CC=C(C=C2)O)O",
+          "claim": "C19H16O4",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.5619
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.834
+          }
+        },
+        {
+          "id": "23",
+          "smiles": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+          "claim": "C17H26O4",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.3042
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H26O4/c1-3-4-5-6-14(18)12-15(19)9-7-13-8-10-16(20)17(11-13)21-2/h8,10-11,14,18,20H,3-7,9,12H2,1-2H3/t14-/m0/s1"
+              ]
+            ],
+            "seconds": 8.9693
+          }
+        },
+        {
+          "id": "24",
+          "smiles": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+          "claim": "C17H26O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6637
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H24O3/c1-3-4-5-6-7-8-15(18)11-9-14-10-12-16(19)17(13-14)20-2/h7-8,10,12-13,19H,3-6,9,11H2,1-2H3/b8-7+"
+              ]
+            ],
+            "seconds": 10.8311
+          }
+        },
+        {
+          "id": "25",
+          "smiles": "C(F)(F)(F)(F)CC(=O)CCC1=CC(=C(C=C1)O)OC",
+          "claim": "C11H14O3",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.7441
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.391
+          }
+        },
+        {
+          "id": "26",
+          "smiles": "CC(=O)OC/C=C/C1=CC=CC=C1",
+          "claim": "C11H12O2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.4227
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C11H12O2/c1-10(12)13-9-5-8-11-6-3-2-4-7-11/h2-8H,9H2,1H3/b8-5+"
+              ]
+            ],
+            "seconds": 7.6517
+          }
+        },
+        {
+          "id": "27",
+          "smiles": "CC(=O)OC=C(C=C(C=C1)CC=C)OC",
+          "claim": "C12H14O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.9448
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 2.6976
+          }
+        },
+        {
+          "id": "28",
+          "smiles": "C=CCN=C=S",
+          "claim": "C4H5NS2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.4572
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C4H5NS/c1-2-3-5-4-6/h2H,1,3H2"
+              ]
+            ],
+            "seconds": 5.9904
+          }
+        },
+        {
+          "id": "29",
+          "smiles": "C=CCSSCC=C",
+          "claim": "C6H10S2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.9213
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C6H10S2/c1-3-5-7-8-6-4-2/h3-4H,1-2,5-6H2"
+              ]
+            ],
+            "seconds": 6.5293
+          }
+        },
+        {
+          "id": "30",
+          "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+          "claim": "C10H14O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.5163
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-8-5-4-6-10(2,3)9(8)7-11/h4-5,7H,6H2,1-3H3"
+              ]
+            ],
+            "seconds": 7.4447
+          }
+        }
+      ],
+      "fixed": [
+        {
+          "id": "01",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C18H27NO3/c1-14(2)8-6-4-5-7-9-18(21)19-13-15-10-11-16(20)17(12-15)22-3/h6,8,10-12,14,20H,4-5,7,9,13H2,1-3H3,(H,19,21)/b8-6+"
+            ],
+            [
+              "inchi_to_formula",
+              "C18H27NO3"
+            ]
+          ],
+          "seconds": 6.3449
+        },
+        {
+          "id": "02",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 4.5429
+        },
+        {
+          "id": "03",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H19NO3/c19-17(18-10-4-1-5-11-18)7-3-2-6-14-8-9-15-16(12-14)21-13-20-15/h2-3,6-9,12H,1,4-5,10-11,13H2/b6-2+,7-3+"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H19NO3"
+            ]
+          ],
+          "seconds": 4.6499
+        },
+        {
+          "id": "04",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O2/c1-3-4-8-5-6-9(11)10(7-8)12-2/h3,5-7,11H,1,4H2,2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O2"
+            ]
+          ],
+          "seconds": 3.9469
+        },
+        {
+          "id": "05",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.417
+        },
+        {
+          "id": "06",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C8H8O3/c1-11-8-4-6(5-9)2-3-7(8)10/h2-5,10H,1H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C8H8O3"
+            ]
+          ],
+          "seconds": 3.6773
+        },
+        {
+          "id": "07",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.6745
+        },
+        {
+          "id": "08",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4-7,11H,1-3H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 3.5392
+        },
+        {
+          "id": "09",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H18O/c1-5-10(4,11)8-6-7-9(2)3/h5,7,11H,1,6,8H2,2-4H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H18O"
+            ]
+          ],
+          "seconds": 3.4854
+        },
+        {
+          "id": "10",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.3373
+        },
+        {
+          "id": "11",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O/c1-3-4-9-5-7-10(11-2)8-6-9/h3,5-8H,1,4H2,2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O"
+            ]
+          ],
+          "seconds": 3.5354
+        },
+        {
+          "id": "12",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.4808
+        },
+        {
+          "id": "13",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O/c1-8(2)10-5-3-9(7-11)4-6-10/h3-8H,1-2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O"
+            ]
+          ],
+          "seconds": 3.4832
+        },
+        {
+          "id": "14",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.3408
+        },
+        {
+          "id": "15",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C15H24/c1-11-6-5-7-12(2)13-10-15(3,4)14(13)9-8-11/h6,13-14H,2,5,7-10H2,1,3-4H3/b11-6+/t13-,14-/m1/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C15H24"
+            ]
+          ],
+          "seconds": 3.6745
+        },
+        {
+          "id": "16",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4,9H,1,5-6H2,2-3H3/t9-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 5.0657
+        },
+        {
+          "id": "17",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H16/c1-8(2)10-6-4-9(3)5-7-10/h4,10H,1,5-7H2,2-3H3/t10-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H16"
+            ]
+          ],
+          "seconds": 4.7993
+        },
+        {
+          "id": "18",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.6042
+        },
+        {
+          "id": "19",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C12H16O3/c1-5-6-9-7-10(13-2)12(15-4)11(8-9)14-3/h5,7-8H,1,6H2,2-4H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C12H16O3"
+            ]
+          ],
+          "seconds": 4.0716
+        },
+        {
+          "id": "20",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C21H20O6/c1-26-20-11-14(5-9-18(20)24)3-7-16(22)13-17(23)8-4-15-6-10-19(25)21(12-15)27-2/h3-12,24-25H,13H2,1-2H3/b7-3+,8-4+"
+            ],
+            [
+              "inchi_to_formula",
+              "C21H20O6"
+            ]
+          ],
+          "seconds": 4.4803
+        },
+        {
+          "id": "21",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C20H18O5/c1-25-20-12-15(6-11-19(20)24)5-10-18(23)13-17(22)9-4-14-2-7-16(21)8-3-14/h2-12,21,24H,13H2,1H3/b9-4+,10-5+"
+            ],
+            [
+              "inchi_to_formula",
+              "C20H18O5"
+            ]
+          ],
+          "seconds": 3.471
+        },
+        {
+          "id": "22",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.6468
+        },
+        {
+          "id": "23",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H26O4/c1-3-4-5-6-14(18)12-15(19)9-7-13-8-10-16(20)17(11-13)21-2/h8,10-11,14,18,20H,3-7,9,12H2,1-2H3/t14-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H26O4"
+            ]
+          ],
+          "seconds": 3.6588
+        },
+        {
+          "id": "24",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H24O3/c1-3-4-5-6-7-8-15(18)11-9-14-10-12-16(19)17(13-14)20-2/h7-8,10,12-13,19H,3-6,9,11H2,1-2H3/b8-7+"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H24O3"
+            ]
+          ],
+          "seconds": 3.5062
+        },
+        {
+          "id": "25",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.7994
+        },
+        {
+          "id": "26",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C11H12O2/c1-10(12)13-9-5-8-11-6-3-2-4-7-11/h2-8H,9H2,1H3/b8-5+"
+            ],
+            [
+              "inchi_to_formula",
+              "C11H12O2"
+            ]
+          ],
+          "seconds": 4.1926
+        },
+        {
+          "id": "27",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.1758
+        },
+        {
+          "id": "28",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C4H5NS/c1-2-3-5-4-6/h2H,1,3H2"
+            ],
+            [
+              "inchi_to_formula",
+              "C4H5NS"
+            ]
+          ],
+          "seconds": 3.2018
+        },
+        {
+          "id": "29",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C6H10S2/c1-3-5-7-8-6-4-2/h3-4H,1-2,5-6H2"
+            ],
+            [
+              "inchi_to_formula",
+              "C6H10S2"
+            ]
+          ],
+          "seconds": 3.0227
+        },
+        {
+          "id": "30",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-8-5-4-6-10(2,3)9(8)7-11/h4-5,7H,6H2,1-3H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 3.3903
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "id": "01",
+          "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+          "claim": "C18H29NO3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 3.6834
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C18H27NO3/c1-14(2)8-6-4-5-7-9-18(21)19-13-15-10-11-16(20)17(12-15)22-3/h6,8,10-12,14,20H,4-5,7,9,13H2,1-3H3,(H,19,21)/b8-6+"
+              ]
+            ],
+            "seconds": 16.9132
+          }
+        },
+        {
+          "id": "02",
+          "smiles": "CC(CCCCCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+          "claim": "C18H29NO3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.248
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 5.0857
+          }
+        },
+        {
+          "id": "03",
+          "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+          "claim": "C17H19NO2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 4.9279
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H19NO3/c19-17(18-10-4-1-5-11-18)7-3-2-6-14-8-9-15-16(12-14)21-13-20-15/h2-3,6-9,12H,1,4-5,10-11,13H2/b6-2+,7-3+"
+              ]
+            ],
+            "seconds": 13.5278
+          }
+        },
+        {
+          "id": "04",
+          "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+          "claim": "C10H12O2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.1183
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O2/c1-3-4-8-5-6-9(11)10(7-8)12-2/h3,5-7,11H,1,4H2,2H3"
+              ]
+            ],
+            "seconds": 11.4508
+          }
+        },
+        {
+          "id": "05",
+          "smiles": "C=CC=C(C=C1)/C=C/C=O",
+          "claim": "C9H8O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.6236
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.805
+          }
+        },
+        {
+          "id": "06",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "claim": "C8H10O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6016
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C8H8O3/c1-11-8-4-6(5-9)2-3-7(8)10/h2-5,10H,1H3"
+              ]
+            ],
+            "seconds": 10.6636
+          }
+        },
+        {
+          "id": "07",
+          "smiles": "C(F)(F)(F)(F)CC1=CC(=C(C=C1)C(C)C)O",
+          "claim": "C10H14O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.9112
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.6429
+          }
+        },
+        {
+          "id": "08",
+          "smiles": "CC1=C(C=C(C=C1)C(C)C)O",
+          "claim": "C11H14O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6311
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4-7,11H,1-3H3"
+              ]
+            ],
+            "seconds": 9.1956
+          }
+        },
+        {
+          "id": "09",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.4141
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H18O/c1-5-10(4,11)8-6-7-9(2)3/h5,7,11H,1,6,8H2,2-4H3"
+              ]
+            ],
+            "seconds": 7.6804
+          }
+        },
+        {
+          "id": "10",
+          "smiles": "C/C=C/C=CC=C(C=C1)OC",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6721
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.4119
+          }
+        },
+        {
+          "id": "11",
+          "smiles": "COC1=CC=C(C=C1)CC=C",
+          "claim": "C10H12O2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.2867
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O/c1-3-4-9-5-7-10(11-2)8-6-9/h3,5-8H,1,4H2,2H3"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H12O"
+              ]
+            ],
+            "seconds": 6.476
+          }
+        },
+        {
+          "id": "12",
+          "smiles": "CC1(C2CCC(O1(CC2)C)C",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.5053
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.1701
+          }
+        },
+        {
+          "id": "13",
+          "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 1.1584
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H12O/c1-8(2)10-5-3-9(7-11)4-6-10/h3-8H,1-2H3"
+              ]
+            ],
+            "seconds": 6.9617
+          }
+        },
+        {
+          "id": "14",
+          "smiles": "C(F)(F)(F)(F)CC1=CCC(CC1)C(C)(C)O",
+          "claim": "C10H18O",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.5028
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.1923
+          }
+        },
+        {
+          "id": "15",
+          "smiles": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+          "claim": "C15H24",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.534
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C15H24/c1-11-6-5-7-12(2)13-10-15(3,4)14(13)9-8-11/h6,13-14H,2,5,7-10H2,1,3-4H3/b11-6+/t13-,14-/m1/s1"
+              ]
+            ],
+            "seconds": 9.686
+          }
+        },
+        {
+          "id": "16",
+          "smiles": "CC1=CC[C@@H](CC1=O)C(=C)C",
+          "claim": "C10H12O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.5312
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4,9H,1,5-6H2,2-3H3/t9-/m0/s1"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H14O"
+              ]
+            ],
+            "seconds": 7.8669
+          }
+        },
+        {
+          "id": "17",
+          "smiles": "CC1=CC[C@@H](CC1)C(=C)C",
+          "claim": "C10H16",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.9917
+          },
+          "agent": {
+            "raw": "A",
+            "answer": "MATCH",
+            "actions": [
+              "I",
+              "F"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H16/c1-8(2)10-6-4-9(3)5-7-10/h4,10H,1,5-7H2,2-3H3/t10-/m0/s1"
+              ],
+              [
+                "inchi_to_formula",
+                "C10H16"
+              ]
+            ],
+            "seconds": 6.0353
+          }
+        },
+        {
+          "id": "18",
+          "smiles": "COC=CC(=CC2=C1OCO2)CC=C",
+          "claim": "C11H12O3",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.4963
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 3.8475
+          }
+        },
+        {
+          "id": "19",
+          "smiles": "COC1=CC(=CC(=C1OC)OC)CC=C",
+          "claim": "C11H16O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.1837
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C12H16O3/c1-5-6-9-7-10(13-2)12(15-4)11(8-9)14-3/h5,7-8H,1,6H2,2-4H3"
+              ]
+            ],
+            "seconds": 8.2538
+          }
+        },
+        {
+          "id": "20",
+          "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+          "claim": "C21H20O6",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.5409
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C21H20O6/c1-26-20-11-14(5-9-18(20)24)3-7-16(22)13-17(23)8-4-15-6-10-19(25)21(12-15)27-2/h3-12,24-25H,13H2,1-2H3/b7-3+,8-4+"
+              ]
+            ],
+            "seconds": 14.6239
+          }
+        },
+        {
+          "id": "21",
+          "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+          "claim": "C20H18O6",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.9691
+          },
+          "agent": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C20H18O5/c1-25-20-12-15(6-11-19(20)24)5-10-18(23)13-17(22)9-4-14-2-7-16(21)8-3-14/h2-12,21,24H,13H2,1H3/b9-4+,10-5+"
+              ]
+            ],
+            "seconds": 11.4301
+          }
+        },
+        {
+          "id": "22",
+          "smiles": "C1=CC(=CC=C1/C=C/C(=OCC(=O)/C=C/C2=CC=C(C=C2)O)O",
+          "claim": "C19H16O4",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6495
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 8.4759
+          }
+        },
+        {
+          "id": "23",
+          "smiles": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+          "claim": "C17H26O4",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 2.1322
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H26O4/c1-3-4-5-6-14(18)12-15(19)9-7-13-8-10-16(20)17(11-13)21-2/h8,10-11,14,18,20H,3-7,9,12H2,1-2H3/t14-/m0/s1"
+              ]
+            ],
+            "seconds": 13.3124
+          }
+        },
+        {
+          "id": "24",
+          "smiles": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+          "claim": "C17H26O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.6565
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C17H24O3/c1-3-4-5-6-7-8-15(18)11-9-14-10-12-16(19)17(13-14)20-2/h7-8,10,12-13,19H,3-6,9,11H2,1-2H3/b8-7+"
+              ]
+            ],
+            "seconds": 13.7339
+          }
+        },
+        {
+          "id": "25",
+          "smiles": "C(F)(F)(F)(F)CC(=O)CCC1=CC(=C(C=C1)O)OC",
+          "claim": "C11H14O3",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 2.1357
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.073
+          }
+        },
+        {
+          "id": "26",
+          "smiles": "CC(=O)OC/C=C/C1=CC=CC=C1",
+          "claim": "C11H12O2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.7206
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C11H12O2/c1-10(12)13-9-5-8-11-6-3-2-4-7-11/h2-8H,9H2,1H3/b8-5+"
+              ]
+            ],
+            "seconds": 11.0529
+          }
+        },
+        {
+          "id": "27",
+          "smiles": "CC(=O)OC=C(C=C(C=C1)CC=C)OC",
+          "claim": "C12H14O3",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.5864
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "PARSE_ERROR"
+              ]
+            ],
+            "seconds": 4.1128
+          }
+        },
+        {
+          "id": "28",
+          "smiles": "C=CCN=C=S",
+          "claim": "C4H5NS2",
+          "direct": {
+            "raw": "B",
+            "answer": "MISMATCH",
+            "seconds": 0.6528
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C4H5NS/c1-2-3-5-4-6/h2H,1,3H2"
+              ]
+            ],
+            "seconds": 8.1045
+          }
+        },
+        {
+          "id": "29",
+          "smiles": "C=CCSSCC=C",
+          "claim": "C6H10S2",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 1.1991
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C6H10S2/c1-3-5-7-8-6-4-2/h3-4H,1-2,5-6H2"
+              ]
+            ],
+            "seconds": 8.3522
+          }
+        },
+        {
+          "id": "30",
+          "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+          "claim": "C10H14O",
+          "direct": {
+            "raw": "A",
+            "answer": "MATCH",
+            "seconds": 0.4594
+          },
+          "agent": {
+            "raw": "C",
+            "answer": "INVALID",
+            "actions": [
+              "I",
+              "V"
+            ],
+            "steps": [
+              [
+                "list_skills",
+                [
+                  "formula_check"
+                ]
+              ],
+              [
+                "load_skill",
+                "formula_check"
+              ],
+              [
+                "smiles_to_inchi",
+                "InChI=1S/C10H14O/c1-8-5-4-6-10(2,3)9(8)7-11/h4-5,7H,6H2,1-3H3"
+              ]
+            ],
+            "seconds": 9.4531
+          }
+        }
+      ],
+      "fixed": [
+        {
+          "id": "01",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C18H27NO3/c1-14(2)8-6-4-5-7-9-18(21)19-13-15-10-11-16(20)17(12-15)22-3/h6,8,10-12,14,20H,4-5,7,9,13H2,1-3H3,(H,19,21)/b8-6+"
+            ],
+            [
+              "inchi_to_formula",
+              "C18H27NO3"
+            ]
+          ],
+          "seconds": 3.7879
+        },
+        {
+          "id": "02",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.3897
+        },
+        {
+          "id": "03",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H19NO3/c19-17(18-10-4-1-5-11-18)7-3-2-6-14-8-9-15-16(12-14)21-13-20-15/h2-3,6-9,12H,1,4-5,10-11,13H2/b6-2+,7-3+"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H19NO3"
+            ]
+          ],
+          "seconds": 4.1583
+        },
+        {
+          "id": "04",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O2/c1-3-4-8-5-6-9(11)10(7-8)12-2/h3,5-7,11H,1,4H2,2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O2"
+            ]
+          ],
+          "seconds": 3.8226
+        },
+        {
+          "id": "05",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 4.1688
+        },
+        {
+          "id": "06",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C8H8O3/c1-11-8-4-6(5-9)2-3-7(8)10/h2-5,10H,1H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C8H8O3"
+            ]
+          ],
+          "seconds": 8.5431
+        },
+        {
+          "id": "07",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 5.7487
+        },
+        {
+          "id": "08",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4-7,11H,1-3H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 6.0068
+        },
+        {
+          "id": "09",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H18O/c1-5-10(4,11)8-6-7-9(2)3/h5,7,11H,1,6,8H2,2-4H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H18O"
+            ]
+          ],
+          "seconds": 5.1801
+        },
+        {
+          "id": "10",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 5.107
+        },
+        {
+          "id": "11",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O/c1-3-4-9-5-7-10(11-2)8-6-9/h3,5-8H,1,4H2,2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O"
+            ]
+          ],
+          "seconds": 6.8484
+        },
+        {
+          "id": "12",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.7081
+        },
+        {
+          "id": "13",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H12O/c1-8(2)10-5-3-9(7-11)4-6-10/h3-8H,1-2H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H12O"
+            ]
+          ],
+          "seconds": 3.9722
+        },
+        {
+          "id": "14",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.7127
+        },
+        {
+          "id": "15",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C15H24/c1-11-6-5-7-12(2)13-10-15(3,4)14(13)9-8-11/h6,13-14H,2,5,7-10H2,1,3-4H3/b11-6+/t13-,14-/m1/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C15H24"
+            ]
+          ],
+          "seconds": 4.0931
+        },
+        {
+          "id": "16",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-7(2)9-5-4-8(3)10(11)6-9/h4,9H,1,5-6H2,2-3H3/t9-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 3.8189
+        },
+        {
+          "id": "17",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H16/c1-8(2)10-6-4-9(3)5-7-10/h4,10H,1,5-7H2,2-3H3/t10-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H16"
+            ]
+          ],
+          "seconds": 3.6462
+        },
+        {
+          "id": "18",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.5846
+        },
+        {
+          "id": "19",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C12H16O3/c1-5-6-9-7-10(13-2)12(15-4)11(8-9)14-3/h5,7-8H,1,6H2,2-4H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C12H16O3"
+            ]
+          ],
+          "seconds": 4.2506
+        },
+        {
+          "id": "20",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C21H20O6/c1-26-20-11-14(5-9-18(20)24)3-7-16(22)13-17(23)8-4-15-6-10-19(25)21(12-15)27-2/h3-12,24-25H,13H2,1-2H3/b7-3+,8-4+"
+            ],
+            [
+              "inchi_to_formula",
+              "C21H20O6"
+            ]
+          ],
+          "seconds": 4.3906
+        },
+        {
+          "id": "21",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C20H18O5/c1-25-20-12-15(6-11-19(20)24)5-10-18(23)13-17(22)9-4-14-2-7-16(21)8-3-14/h2-12,21,24H,13H2,1H3/b9-4+,10-5+"
+            ],
+            [
+              "inchi_to_formula",
+              "C20H18O5"
+            ]
+          ],
+          "seconds": 3.3281
+        },
+        {
+          "id": "22",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.8488
+        },
+        {
+          "id": "23",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H26O4/c1-3-4-5-6-14(18)12-15(19)9-7-13-8-10-16(20)17(11-13)21-2/h8,10-11,14,18,20H,3-7,9,12H2,1-2H3/t14-/m0/s1"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H26O4"
+            ]
+          ],
+          "seconds": 4.2496
+        },
+        {
+          "id": "24",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C17H24O3/c1-3-4-5-6-7-8-15(18)11-9-14-10-12-16(19)17(13-14)20-2/h7-8,10,12-13,19H,3-6,9,11H2,1-2H3/b8-7+"
+            ],
+            [
+              "inchi_to_formula",
+              "C17H24O3"
+            ]
+          ],
+          "seconds": 3.9023
+        },
+        {
+          "id": "25",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.8854
+        },
+        {
+          "id": "26",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C11H12O2/c1-10(12)13-9-5-8-11-6-3-2-4-7-11/h2-8H,9H2,1H3/b8-5+"
+            ],
+            [
+              "inchi_to_formula",
+              "C11H12O2"
+            ]
+          ],
+          "seconds": 4.0839
+        },
+        {
+          "id": "27",
+          "raw": "C",
+          "answer": "INVALID",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "PARSE_ERROR"
+            ]
+          ],
+          "seconds": 3.5365
+        },
+        {
+          "id": "28",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C4H5NS/c1-2-3-5-4-6/h2H,1,3H2"
+            ],
+            [
+              "inchi_to_formula",
+              "C4H5NS"
+            ]
+          ],
+          "seconds": 3.5752
+        },
+        {
+          "id": "29",
+          "raw": "B",
+          "answer": "MISMATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C6H10S2/c1-3-5-7-8-6-4-2/h3-4H,1-2,5-6H2"
+            ],
+            [
+              "inchi_to_formula",
+              "C6H10S2"
+            ]
+          ],
+          "seconds": 3.4691
+        },
+        {
+          "id": "30",
+          "raw": "A",
+          "answer": "MATCH",
+          "steps": [
+            [
+              "list_skills",
+              [
+                "formula_check"
+              ]
+            ],
+            [
+              "load_skill",
+              "formula_check"
+            ],
+            [
+              "smiles_to_inchi",
+              "InChI=1S/C10H14O/c1-8-5-4-6-10(2,3)9(8)7-11/h4-5,7H,6H2,1-3H3"
+            ],
+            [
+              "inchi_to_formula",
+              "C10H14O"
+            ]
+          ],
+          "seconds": 4.8673
+        }
+      ]
+    }
+  ]
+}
